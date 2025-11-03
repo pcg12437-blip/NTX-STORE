@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "NTX STORE": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
